@@ -1,18 +1,18 @@
-# 👋🧩 Morphe Patches template
+# YouTube Clockwise
 
-Template repository for Morphe Patches.
+YouTube Morphe patches inspired by Hank Green's ClockwiseTV app.
 
 ## ❓ About
 
-Patches for apps I like.
+Hank Green's [ClockwiseTV](https://www.clockwisetv.com/about) emphasizes building healthy limitations into our media consumption directly into the apps. I wanted to bring some of those concepts to YouTube itself.
 
 <!-- TODO: Update this about section with a brief introduction/summary about this repo and what it offers. -->
 
 ### How to use these patches
 
-Click the button below, or manually add this repo url to Morphe Manager: https://github.com/xyz-user/xyz-patches
+Click the button below, or manually add this repo url to Morphe Manager: https://github.com/cmajorix/youtube-clockwise
 
-<a href="https://morphe.software/add-source?github=xyz-user/xyz-patches">
+<a href="https://morphe.software/add-source?github=cmajorix/youtube-clockwise">
   <img src=".github/assets/add-to-morphe.svg" alt="Add to Morphe" height="48">
 </a>
 
